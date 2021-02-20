@@ -64,7 +64,7 @@ A few explanations here.
 
 * You may have remarked the presence of `id` and `_destroy` among those params. These are necessary for edit actions : if you want to allow your users to destroy or update existing records, these are **mandatory**.  Otherwise, Rails won't be able to recognize these records as existing ones, and will just create new ones. More info [here](https://api.rubyonrails.org/classes/ActiveRecord/NestedAttributes/ClassMethods.html).
 
-## Basic Usage
+### On to the views
 
 Dealing with nested attributes means you'll generally have to handle a few things inside your form:
 * Display fields for the **persisted records** (here, pre-existing `:tasks`)
