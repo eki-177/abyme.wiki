@@ -1,3 +1,7 @@
+Welcome to this tutorial !
+
+Let's get you through the manual configuration for the `abyme` gem.
+
 ### Models
 Let's consider a to-do application with Projects having many Taks, themselves having many Comments.
 ```ruby
@@ -123,3 +127,5 @@ Let's now take care of our comments fields. We'll add these using our neat *auto
 <%= f.abyme_for(:comments) %>
 ```
 The rest of the code ? If the default configuration you saw above in the `form.html.erb` suits you, and the order in which the different resources appear feels right (persisted first, new fields second, and the 'Add' button last), then you can just spare the block, and it will be taken care of for you. We'll just write our `comment_fields.html.erb` partial in the `views/abyme` directory and we'll be all set.
+
+If you want to know more about more advanced configuration option, get a peak into our advanced configuration wiki.
