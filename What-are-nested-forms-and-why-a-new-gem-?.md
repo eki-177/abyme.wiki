@@ -3,3 +3,7 @@ Nested forms (or more accurately *nested fields* or *nested attributes*) are for
 Rails provides [its own helper](https://api.rubyonrails.org/v6.0.1/classes/ActionView/Helpers/FormHelper.html#method-i-fields_for) to handle nested attributes. **abyme** is basically a smart wrapper around it, offering easier syntax along with some fancy additions. To work properly, some configuration will be required in both models and controllers (see our [step by step tutorial](https://github.com/bear-in-mind/abyme/wiki/Step-by-step-Tutorial)).
 
 What Rails doesn't provide natively is the possibility to **dynamically add new associations on the fly**, which requires Javascript implementation. What this means it that you would normally have to know in advance how many fields you'd like to display (1, 2 or any number of `:tasks`), which isn't very usable in this day and age. This is what the [cocoon gem](https://github.com/nathanvda/cocoon) has been helping with for the past 7 years. This gem still being implemented in JQuery (which [Rails dropped as a dependency](https://github.com/rails/rails/issues/25208)), we wanted to propose a more plug'n'play approach, using Hotwire [Stimulus](https://stimulusjs.org/) instead.
+
+Here are some useful resources we used for this gem: 
+- The [cocoon gem](https://github.com/nathanvda/cocoon)
+- [This Drifting Ruby tutorial](https://www.driftingruby.com/episodes/nested-forms-from-scratch-with-stimulusjs) by [David Kimura](https://github.com/kobaltz)
