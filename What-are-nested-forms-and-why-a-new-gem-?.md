@@ -5,6 +5,7 @@ Rails provides [its own helper](https://api.rubyonrails.org/v6.0.1/classes/Actio
 What Rails doesn't provide natively is the possibility to **dynamically add new associations on the fly**, which requires Javascript implementation. What this means it that you would normally have to know in advance how many fields you'd like to display (1, 2 or any number of `:tasks`), which isn't very usable in this day and age. This is what the [cocoon gem](https://github.com/nathanvda/cocoon) has been helping with for the past 7 years. This gem still being implemented in JQuery (which [Rails dropped as a dependency](https://github.com/rails/rails/issues/25208)), we wanted to propose a more plug'n'play approach, using Hotwire [Stimulus](https://stimulusjs.org/) instead.
 
 Here are some useful resources we used for this gem:
-- Rails's [official documentation](https://api.rubyonrails.org/classes/ActiveRecord/NestedAttributes/ClassMethods.html)
+- Rails's official docs for [nested attributes](https://api.rubyonrails.org/classes/ActiveRecord/NestedAttributes/ClassMethods.html)
+- Rails's doc for [fields_for](https://guides.rubyonrails.org/form_helpers.html#binding-a-form-to-an-object-the-fields-for-helper)
 - The [cocoon gem](https://github.com/nathanvda/cocoon)
 - [This Drifting Ruby tutorial](https://www.driftingruby.com/episodes/nested-forms-from-scratch-with-stimulusjs) by [David Kimura](https://github.com/kobaltz)
